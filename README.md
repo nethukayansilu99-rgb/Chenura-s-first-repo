@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm Chenura Oshada
+# 👋 Hey there! I'm Chenura Oshada sir
 
 ### 🚀 Welcome to my very first GitHub repository!
 
@@ -47,7 +47,7 @@ You might find:
 
 I don't expect to become an expert overnight.
 
-My goal is simple:
+ Chenura Oshada goal is simple:
 
 > **Learn something new every day. Write better code every time. Never stop building.**
 
